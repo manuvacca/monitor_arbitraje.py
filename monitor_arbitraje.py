@@ -47,8 +47,8 @@ COMISION_RETIRO_BINANCE: float = 0.01   # 1,0% retiro de pesos desde Binance
 COMISION_EXCHANGE_LOCAL: float = 0.001  # 0,1% referencia planilla rulo.xlsx
 
 # Notificaciones por WhatsApp via CallMeBot (pega tu numero SIN "+" y tu apikey)
-WHATSAPP_PHONE: str = os.environ.get("WHATSAPP_PHONE", "5492344438933")
-WHATSAPP_APIKEY: str = os.environ.get("WHATSAPP_APIKEY", "2601053")
+WHATSAPP_PHONE: str = os.environ.get("WHATSAPP_PHONE", "")
+WHATSAPP_APIKEY: str = os.environ.get("WHATSAPP_APIKEY", "")
 
 # Respaldo opcional por Telegram
 TELEGRAM_BOT_TOKEN: str = os.environ.get("TELEGRAM_BOT_TOKEN", "")
