@@ -2,9 +2,7 @@ name: Monitor Arbitraje AR
 
 on:
   schedule:
-    # Cada 15 min de 09:00 a 22:45 hs Argentina (12:00 a 01:45 UTC)
-    - cron: "*/15 12-23 * * *"
-    - cron: "*/15 0-1 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch: # Te deja correrlo a mano para probar
 
 jobs:
