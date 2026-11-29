@@ -2,7 +2,7 @@ name: Monitor Arbitraje AR
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch: # Te deja correrlo a mano para probar
 
 jobs:
